@@ -1,0 +1,6 @@
+{
+  "name": "Wearable Art — Fashion AI Agent",
+  "description": "Interactive AI Fashion Stylist and program showcase transforming AI ideas into wearable art, presented by Ksenia Bojic, Jocelyn Rodriguez, and Leo Hamilton.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
